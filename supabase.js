@@ -113,7 +113,11 @@
       return sb.auth.signUp({
         email: email,
         password: password,
-        options: { data: profileMeta }
+        options: {
+  data: profileMeta,
+  emailRedirectTo: 'https://horodavid-eng.github.io/InfoSchool/'
+}
+
       }).then(function (res) {
         if (res.error) throw res.error;
         return res.data;
