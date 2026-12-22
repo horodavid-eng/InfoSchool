@@ -758,11 +758,11 @@ function renderNav(route) {
 function render() {
   SchoolsStore.listeners.clear();
   let route = location.hash.replace(/^#/, ''), arg;
-   if (route.startsWith('access_token=')) {
-  history.replaceState(null, '', location.pathname + '#connexion');
-  route = 'connexion';
-  toast('E-mail confirmé ! Vous pouvez vous connecter.');
-}
+  if (route.startsWith('access_token=')) {
+    history.replaceState(null, '', location.pathname + '#connexion');
+    route = 'connexion';
+    toast('E-mail confirmé ! Vous pouvez vous connecter.');
+  }
 
   if (route.startsWith('etab-')) { arg = route.slice(5); route = 'etab'; }
   if (route === 'accueil') route = '';
